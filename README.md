@@ -27,8 +27,8 @@ The argument covers arbitrary admissible horizon profiles and determines the int
 
 ## Repository Contents
 
-- `ChargedHorizonAdS_Paper.pdf` — Research manuscript
-- `ChargedHorizonAdS.lean` — Lean formalization
+- `ChargedHorizonAdS_Paper-2.pdf` — Research manuscript
+- `ChargedHorizonAdS(1).lean` — Lean formalization
 
 ## Formal Verification
 
