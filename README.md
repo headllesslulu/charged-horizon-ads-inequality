@@ -38,7 +38,7 @@ It verifies the electromagnetic integral estimate, normalized horizon-profile in
 
 To verify the source within a compatible Mathlib project:
 
-    lake env lean ChargedHorizonAdS.lean
+    lake env lean ChargedHorizonAdS(1).lean
 
 ## Research Status
 
